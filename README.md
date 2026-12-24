@@ -149,22 +149,7 @@ I handled system architecture, backend integrations, and frontend delivery, focu
 
 </div>
 
-<!-- Webnixke -->
-<div style="border-radius:14px; padding:20px; margin-bottom:20px; background:linear-gradient(135deg,#00bfff33,#0d1117); box-shadow:0 0 25px rgba(0,191,255,0.35); border:1px solid #00bfff;">
 
-<strong>Webnixke</strong><br/>
-<span>Business & Digital Solutions Platform</span>
-
-<p>
-Webnixke is a production website built to represent digital services and online presence for clients.  
-I implemented the frontend structure, performance optimizations, and deployment, ensuring clarity, speed, and professional presentation.
-</p>
-
-<a href="https://webnixke.com" target="_blank">
-  <img src="https://img.shields.io/badge/View_Live_Site-00bfff?style=for-the-badge" />
-</a>
-
-</div>
 
 ---
 
